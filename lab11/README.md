@@ -19,7 +19,9 @@ int main() {
 }
 ```
 <img width="709" height="772" alt="image" src="https://github.com/user-attachments/assets/f4520231-c521-48c3-a4a1-011011b5bfd0" />
-отсутствует декларация функции, фунуция foo еще не знает о существовании bar в момент исполнения
+
+
+отсутствует декларация функции, фунуция foo еще не знает о существовании bar в момент исполнения<br>
 
 <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/0f490ee0-a646-4572-a0ed-73d115daf0ef" />
 
