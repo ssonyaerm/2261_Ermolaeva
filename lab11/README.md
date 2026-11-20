@@ -18,7 +18,10 @@ int main() {
     return 0;
 }
 ```
-<img width="320" height="356" alt="image" src="https://github.com/user-attachments/assets/afcc47f5-16b5-41c8-afdb-4740850d7e3a" />
+<img width="709" height="772" alt="image" src="https://github.com/user-attachments/assets/f4520231-c521-48c3-a4a1-011011b5bfd0" />
+отсутствует декларация функции, фунуция foo еще не знает о существовании bar в момент исполнения
+
+<img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/0f490ee0-a646-4572-a0ed-73d115daf0ef" />
 
 
 ### Задание 2 **(1)**
