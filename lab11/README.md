@@ -18,6 +18,8 @@ int main() {
     return 0;
 }
 ```
+<img width="320" height="356" alt="image" src="https://github.com/user-attachments/assets/afcc47f5-16b5-41c8-afdb-4740850d7e3a" />
+
 
 ### Задание 2 **(1)**
 
