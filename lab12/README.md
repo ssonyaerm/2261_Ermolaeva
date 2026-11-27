@@ -9,12 +9,17 @@
 конструктор. Найдите размер одного объекта этого класса с
 использованием* **sizeof**.
 
+<img width="531" height="437" alt="image" src="https://github.com/user-attachments/assets/aa4bc8e9-c053-4f1a-b568-81e84f950649" />
+
+
 ### Задание 2 **(2)**
 
 *Добавьте в класс методы для вычисления объема коробки и
 площади поверхности всех граней. Напишите программу, тестирующую
 работу методов. Проверьте, изменился ли размер одного объекта этого
 класса. Объясните результат*
+<img width="536" height="525" alt="image" src="https://github.com/user-attachments/assets/58564893-d68c-4fb7-b4b4-53ebf026235f" />
+
 
 ### Задание 3 **(2)**
 
@@ -23,6 +28,11 @@
 оба объекта. Не забывайте, что объекты созданные в куче следует
 освобождать.*
 
+<img width="1057" height="405" alt="image" src="https://github.com/user-attachments/assets/05dde45e-caa6-41b8-a30c-ce7cd1b61c58" />
+
+<img width="608" height="416" alt="image" src="https://github.com/user-attachments/assets/74173944-2af6-48a8-be61-0d73f08b7779" />
+
+
 
 ### Задание 4 **(2)**
 
@@ -30,6 +40,11 @@
 адресов всех четырех полей. Создайте три объекта этого класса в
 куче, в статической памяти и на стеке. Выведите адреса полей.
 Объясните результат.*
+
+<img width="1231" height="509" alt="image" src="https://github.com/user-attachments/assets/dfca6c9e-cb69-4361-865c-c4fb431b181d" />
+
+<img width="536" height="359" alt="image" src="https://github.com/user-attachments/assets/d87cb87d-75b1-4fe1-8c39-139d9baf6b14" />
+
 
 ### Задание 5 **(2)**
 
@@ -63,6 +78,27 @@ private :
 точки. 
 
 Напишите программу для проверки работы методов.*
+
+~~~
+class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+    def __str__(self):
+        return f"Point({self.x}, {self.y})"
+
+
+if __name__ == "__main__":
+    p1 = Point(3, 4)
+    p2 = Point(-1.5, 2.25)
+
+    print(p1)
+    print(p2)
+    print(f"p1.x = {p1.x}, p1.y = {p1.y}")
+    print(f"p2.x = {p2.x}, p2.y = {p2.y}")
+~~~
+
 
 ### Задание 8 **(2)**
 
