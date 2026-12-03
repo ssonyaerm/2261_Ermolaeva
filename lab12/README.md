@@ -48,6 +48,9 @@
 присваиванием* ```x=y``` *и* ```*x=*y```.
 
 
+<img width="454" height="602" alt="image" src="https://github.com/user-attachments/assets/3cbe5714-73cb-4242-b230-af9d7fceb624" />
+
+
 ### Задание 6 **(3)**
 
 *Запишите класс* **rational** *(рациональное число, представленное в
@@ -65,6 +68,11 @@ private :
 * *работала инициализация* ```rational r = 3;```
 * *работала инициализация* ```rational r(-2, 3);```
 * *работала инициализация* ```rational t = r;```
+
+
+<img width="427" height="610" alt="image" src="https://github.com/user-attachments/assets/fe49cf70-ba40-404e-a240-f23050251085" />
+
+
 
 ### Задание 7 **(2)**
 
