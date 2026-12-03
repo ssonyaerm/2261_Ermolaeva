@@ -18,7 +18,8 @@
 площади поверхности всех граней. Напишите программу, тестирующую
 работу методов. Проверьте, изменился ли размер одного объекта этого
 класса. Объясните результат*
-<img width="536" height="525" alt="image" src="https://github.com/user-attachments/assets/58564893-d68c-4fb7-b4b4-53ebf026235f" />
+<img width="421" height="547" alt="image" src="https://github.com/user-attachments/assets/2a4f4d19-8e68-4c69-9687-72aa83ba7c28" />
+
 
 
 ### Задание 3 **(2)**
@@ -28,10 +29,7 @@
 оба объекта. Не забывайте, что объекты созданные в куче следует
 освобождать.*
 
-<img width="1057" height="405" alt="image" src="https://github.com/user-attachments/assets/05dde45e-caa6-41b8-a30c-ce7cd1b61c58" />
-
-<img width="608" height="416" alt="image" src="https://github.com/user-attachments/assets/74173944-2af6-48a8-be61-0d73f08b7779" />
-
+<img width="475" height="584" alt="image" src="https://github.com/user-attachments/assets/a0fc30f0-10bc-4c77-8641-fa124769ffea" />
 
 
 ### Задание 4 **(2)**
@@ -41,10 +39,8 @@
 куче, в статической памяти и на стеке. Выведите адреса полей.
 Объясните результат.*
 
-<img width="1231" height="509" alt="image" src="https://github.com/user-attachments/assets/dfca6c9e-cb69-4361-865c-c4fb431b181d" />
 
-<img width="536" height="359" alt="image" src="https://github.com/user-attachments/assets/d87cb87d-75b1-4fe1-8c39-139d9baf6b14" />
-
+<img width="614" height="557" alt="image" src="https://github.com/user-attachments/assets/861f0bfc-2c72-4294-be63-a5d18126f634" />
 
 ### Задание 5 **(2)**
 
