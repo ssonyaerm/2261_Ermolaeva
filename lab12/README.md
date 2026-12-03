@@ -29,7 +29,8 @@
 оба объекта. Не забывайте, что объекты созданные в куче следует
 освобождать.*
 
-<img width="475" height="584" alt="image" src="https://github.com/user-attachments/assets/a0fc30f0-10bc-4c77-8641-fa124769ffea" />
+<img width="472" height="590" alt="image" src="https://github.com/user-attachments/assets/e9e72833-eed0-497d-a7ec-91029bce15e7" />
+
 
 
 ### Задание 4 **(2)**
@@ -48,7 +49,8 @@
 присваиванием* ```x=y``` *и* ```*x=*y```.
 
 
-<img width="454" height="602" alt="image" src="https://github.com/user-attachments/assets/3cbe5714-73cb-4242-b230-af9d7fceb624" />
+<img width="832" height="341" alt="image" src="https://github.com/user-attachments/assets/83eb229d-7b74-4a08-923d-6f58fa09efdf" />
+
 
 
 ### Задание 6 **(3)**
@@ -70,7 +72,8 @@ private :
 * *работала инициализация* ```rational t = r;```
 
 
-<img width="427" height="610" alt="image" src="https://github.com/user-attachments/assets/fe49cf70-ba40-404e-a240-f23050251085" />
+<img width="509" height="344" alt="image" src="https://github.com/user-attachments/assets/c5a0efb9-fe0d-4b88-a657-04feeb29400a" />
+
 
 
 
@@ -102,6 +105,9 @@ if __name__ == "__main__":
     print(f"p1.x = {p1.x}, p1.y = {p1.y}")
     print(f"p2.x = {p2.x}, p2.y = {p2.y}")
 ~~~
+
+<img width="469" height="514" alt="image" src="https://github.com/user-attachments/assets/225f734a-269b-4b43-83f8-48288cc0844c" />
+
 
 
 ### Задание 8 **(2)**
@@ -143,6 +149,9 @@ if __name__ == "__main__":
     print(f"bottom_right = {rect.bottom_right}")
 ~~~
 
+<img width="483" height="418" alt="image" src="https://github.com/user-attachments/assets/c46dc265-6b7f-4381-8d77-a77f6f14244f" />
+
+
 ### Задание 9 **(2)**
 
 *Добавьте в класс функцию для вычисления площади
@@ -150,6 +159,9 @@ if __name__ == "__main__":
 определения класса, а в процессе работы программы.*
 
 *Проверьте работоспособность функции.*
+
+<img width="457" height="494" alt="image" src="https://github.com/user-attachments/assets/254f654a-5e61-44d7-ab75-08c963f1f16b" />
+
 
 ### Задание 10 **(2)**
 
@@ -165,6 +177,9 @@ if __name__ == "__main__":
 на* **Segment**.
 
 *Проверьте работу методов до и после изменения типа.*
+
+
+<img width="484" height="707" alt="image" src="https://github.com/user-attachments/assets/cd362cb9-c3a5-4553-8a6c-64ff9f32dc44" />
 
 
 ## Дополнительные задания
