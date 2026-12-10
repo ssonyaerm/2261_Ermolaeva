@@ -24,10 +24,10 @@
 
 *Выведите размер объекта в байтах.*
 
-<img width="571" height="357" alt="image" src="https://github.com/user-attachments/assets/062b87b4-6edf-4bed-90f2-d1a94cebb8f4" />
-<img width="579" height="868" alt="image" src="https://github.com/user-attachments/assets/c91ae247-6562-4757-8cfe-2cc7ea5d771f" />
 
-<img width="458" height="226" alt="image" src="https://github.com/user-attachments/assets/312152d5-fe35-4880-ad68-fca0e702ad5c" />
+<img width="1510" height="580" alt="image" src="https://github.com/user-attachments/assets/fef16a34-346d-49aa-bf2b-23d3eb2e0761" />
+<img width="888" height="927" alt="image" src="https://github.com/user-attachments/assets/212d9c98-313f-4e24-93b4-09b01e141fc4" />
+
 
 
 
@@ -42,6 +42,10 @@
 
 *Проверьте работу методов.*
 
+<img width="838" height="921" alt="image" src="https://github.com/user-attachments/assets/bba77d62-15f3-498b-b4b9-903b2d49b8b5" />
+
+<img width="684" height="783" alt="image" src="https://github.com/user-attachments/assets/b01ab6ea-630f-4577-9e29-2580b5776019" />
+
 ### Задание 3 **(2)**
 
 *Создайте по два объекта классов* **box** и **extbox** *на стеке и в куче. Выведите адреса 
@@ -49,6 +53,14 @@
 *Найдите размер объектов. Нарисуйте расположение полей объектов в памяти.*
 
 *В отчет запишите выводы.*
+
+<img width="1447" height="1186" alt="image" src="https://github.com/user-attachments/assets/2dc7330f-c68b-43f9-9c7b-8b1320082ea7" />
+
+<img width="660" height="742" alt="image" src="https://github.com/user-attachments/assets/b0815b35-9059-4b8b-9426-5591ea9e7785" />
+
+
+Объекты на стеке и в куче имеют одинаковый размер, но разные адреса. Размер класса extbox на 4 байта больше размера класса box из-за дополнительного поля thickness.
+
 
 ### Задание 4 **(2)**
 
@@ -61,6 +73,15 @@ box *y = new extbox(10, 6, 3, 1);
 *Как компилятор определяет из какого класса следует вызвать метод?*
 
 *В отчет запишите выводы.*
+
+
+<img width="828" height="710" alt="image" src="https://github.com/user-attachments/assets/82168cae-a150-4383-9b4d-bad76269d873" />
+
+<img width="660" height="742" alt="image" src="https://github.com/user-attachments/assets/e0aafde8-fc6d-4086-9928-762f940db45f" />
+
+
+Компилятор выбирает метод по типу указателя, поскольку метод volume не является виртуальным. Поэтому через указатель типа box вызывается метод класса box, даже если объект принадлежит классу extbox.
+
 
 ### Задание 5 **(2)**
 
@@ -75,12 +96,32 @@ box *y = new extbox(10, 6, 3, 1);
 
 *В отчет запишите выводы.*
 
+<img width="1421" height="651" alt="image" src="https://github.com/user-attachments/assets/45d50c73-b634-47d4-958d-51311de683cb" />
+
+<img width="910" height="814" alt="image" src="https://github.com/user-attachments/assets/2f3570f0-f776-4e51-af39-6707fd193398" />
+
+<img width="773" height="971" alt="image" src="https://github.com/user-attachments/assets/01b7f6ef-9813-4400-9600-b7c0d8dab625" />
+
+
+
+После добавления виртуального метода размер объектов увеличился, а адреса полей сместились из-за появления указателя на таблицу виртуальных методов. Теперь метод volume() вызывается по фактическому типу объекта, а не по типу указателя.
+
+
 ### Задание 6 **(3)**
 
 *Напишите программу, в которой будет создаваться вектор из 8 объектов классов* **box** и **extbox**. 
 *В векторе должны храниться указатели на объекты различных классов. Далее требуется упорядочить коробки
 в векторе по возрастанию их объема.* *После сортировки программа должна выводить размеры коробок.*
 
+
+<img width="760" height="964" alt="image" src="https://github.com/user-attachments/assets/93e0153b-8780-4641-a5ba-a345ce87ed53" />
+
+
+<img width="1479" height="1500" alt="image" src="https://github.com/user-attachments/assets/5c640d9a-508a-4e58-b70b-6a22fbf18575" />
+
+В векторе хранятся указатели на объекты разных классов. С помощью функции sort() коробки сортируются по возрастанию объёма.<br>
+
+В этом задании отдельный вывод и схема памяти не требуются, достаточно скриншота кода и результата выполнения.
 
 ### Задание 7 **(4)**
 
@@ -104,6 +145,16 @@ box *y = new extbox(10, 6, 3, 1);
 
 *В отчет запишите выводы.*
 
+
+<img width="1151" height="640" alt="image" src="https://github.com/user-attachments/assets/61604675-6daa-4874-8879-71a972f006cd" />
+
+<img width="840" height="585" alt="image" src="https://github.com/user-attachments/assets/97fc3a49-55f4-459a-a51e-e35f594eb7de" />
+
+<img width="1450" height="949" alt="image" src="https://github.com/user-attachments/assets/2664f254-35e2-4351-b2f3-056915d9b193" />
+
+При множественном наследовании объект содержит поля обоих родительских классов. Сложности возникают из-за необходимости корректировки адресов указателей, наличия нескольких таблиц виртуальных методов и возможного совпадения имён методов.
+
+
 ### Задание 8 **(3)**
 
 *Напишите программу, в которой объявите вектор из указателей типа* **box**. *Создайте несколько объектов разных типов*
@@ -111,6 +162,10 @@ box *y = new extbox(10, 6, 3, 1);
 Напишите программу, которая найдет количество объектов каждого из типов в векторе.*
 
 *В отчет запишите пояснения к работе программы.*
+
+<img width="1405" height="1032" alt="image" src="https://github.com/user-attachments/assets/bcbf2822-9c1e-45ab-be7c-8f97cdec003b" />
+
+С помощью оператора typeid определяется фактический тип каждого объекта в векторе. Для каждого класса используется отдельный счётчик.
 
 ## Дополнительные задания
 
