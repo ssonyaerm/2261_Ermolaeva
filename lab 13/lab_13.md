@@ -118,7 +118,8 @@ box *y = new extbox(10, 6, 3, 1);
 <img width="760" height="964" alt="image" src="https://github.com/user-attachments/assets/93e0153b-8780-4641-a5ba-a345ce87ed53" />
 
 
-<img width="1479" height="1500" alt="image" src="https://github.com/user-attachments/assets/5c640d9a-508a-4e58-b70b-6a22fbf18575" />
+<img width="1345" height="867" alt="image" src="https://github.com/user-attachments/assets/5bd4fc7d-cba0-4003-a277-6119f6182204" />
+
 
 В векторе хранятся указатели на объекты разных классов. С помощью функции sort() коробки сортируются по возрастанию объёма.<br>
 
