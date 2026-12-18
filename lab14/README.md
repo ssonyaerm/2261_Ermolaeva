@@ -14,6 +14,10 @@
 * *Сколько функций abs будет в исполняемом коде? Обоснуйте ответ.*
 * *Какие требования к типам предъявляет каждая из написанных вами функций?*
 
+<img width="280" height="615" alt="image" src="https://github.com/user-attachments/assets/aa8514b5-9d6d-459e-95d9-6df6da41dfb1" />
+
+<img width="905" height="403" alt="image" src="https://github.com/user-attachments/assets/4e189a44-7bf2-497f-a4b7-33852558eddf" />
+
 
 ### Задание 2 **(2)**
 
