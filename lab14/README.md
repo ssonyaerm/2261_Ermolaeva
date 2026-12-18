@@ -28,6 +28,8 @@
 
 *Проверьте работу функции на нескольких примерах с различными типами и предикатами.*
 
+<img width="994" height="635" alt="image" src="https://github.com/user-attachments/assets/e6693acb-784f-4bb2-b644-b315dd9ba543" />
+
 
 ### Задание 3 **(2)**
 
