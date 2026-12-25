@@ -193,7 +193,8 @@ constexpr inline T ipow (int N, T x){
 ```
 <img width="755" height="671" alt="image" src="https://github.com/user-attachments/assets/dd75bd96-599d-40f6-a0eb-3b2bbc622bfa" />
 
-<img width="778" height="600" alt="image" src="https://github.com/user-attachments/assets/4c569db1-87a4-4baf-a554-1536a6f59280" />
+<img width="355" height="155" alt="image" src="https://github.com/user-attachments/assets/80ce4827-c9c8-473b-a531-d1f1fe64c371" />
+
 
 
 1. При положительной целой степени и корректных арифметических операциях результаты одинаковы.<br>
@@ -237,10 +238,6 @@ int numerator<T>::count = 0;
 
 <img width="1350" height="616" alt="image" src="https://github.com/user-attachments/assets/6665de28-8916-4d33-8a89-ee62df124b4d" />
 
-
-<img width="1020" height="652" alt="image" src="https://github.com/user-attachments/assets/e9ab36b2-27f5-43bb-97f4-3fa88a20cd99" />
-
-<img width="592" height="172" alt="image" src="https://github.com/user-attachments/assets/f80ce416-9677-41df-9d14-8a16e4012906" />
 
 
 Нумерация не сквозная между типами. У каждой специализации numerator<T> свой статический счётчик count. Поэтому объекты int, double и std::string имеют независимую нумерацию с нуля. В примере копирование объектов сохраняет id и не увеличивает count, как в образце задания.
